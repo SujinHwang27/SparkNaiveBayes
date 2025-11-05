@@ -1,5 +1,5 @@
 # Problem Definition
-pyspark_naivebayes.ipynb implements a multinomial Naive Bayes Classifier that reads and classifies resumes by their industry category in pyspark environment. The word counts are weighted with inverse document frequency.
+pyspark_naivebayes.ipynb implements a multinomial Naive Bayes Classifier that reads and classifies resumes by their industry category in PySpark. For beginners in PySpark, the code can be run in Google Colab by loading the notebook. The word counts for Naive Bayes algorithm are weighted with inverse document frequencies.
 
 
 # Dataset
@@ -12,14 +12,12 @@ The pseudocode of the core algorithm (of Section 7.  Naive Bayes Training) follo
 1. Build global vocabulary
 2. Turn each document (resume) into a TF-IDF sparse vector
 3. Calculate log prior
-3-a.	calculate class priors (# of docs of the class / # of toal docs)
-3-b.	calculate log prior
+    * 3-a.	calculate class priors (# of docs of the class / # of toal docs)
+    * 3-b.	calculate log prior
 4. Calculate log likelihoods
-4-a.	aggregate the sparse vectors from 2, grouped by class
-4-b.	calculate likelihood P(x_i|C_k)= (x_ik + 1) / (C_k + alpha * num_features)
-(probability of token i occurring in class k)
-(1 and alpha*num_features are added for Laplace Smoothing)
-4-c.	calculate log likelihood
+    * 4-a.	aggregate the sparse vectors from 2, grouped by class
+    * 4-b.	calculate likelihood P(x_i|C_k)= (x_ik + 1) / (C_k + alpha * num_features), which is probability of token i occurring in class k. 1 and alpha*num_features are added for Laplace Smoothing.
+    * 4-c.	calculate log likelihood
 
 
 
@@ -38,10 +36,7 @@ Model details like class priors will be printed out as you run the cell in Secti
 
 Prediction results such as test accuracy and confusion matrix on test data will be printed out as you run the cell in Section 8. Naive Bayes Prediction & Accuracy. 
 
-Same thing can be found on the report document
-
 
 
 ## In case of Errors
-Click 'Runtime' tab and select 'Disconnect and delete runtime' and then run all again.
-# SparkNaiveBayes
+If you are running the notebook in Colab, click 'Runtime' tab and select 'Disconnect and delete runtime' and then run all again.
