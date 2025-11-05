@@ -20,8 +20,6 @@ The pseudocode of the core algorithm (of Section 7.  Naive Bayes Training) follo
     * 4-c.	calculate log likelihood
 
 
-
-
 # Code
 The code is in pyspark_naivebayes.ipynb file. To make it run regardless of the local environment, it is written in Google Colab environment. **Open this notebook in Google Colab** and run cell by cell or, to run all the cells at once, click the 'Run all' icon under the tabs. 
 
@@ -36,6 +34,8 @@ Model details like class priors will be printed out as you run the cell in Secti
 
 Prediction results such as test accuracy and confusion matrix on test data will be printed out as you run the cell in Section 8. Naive Bayes Prediction & Accuracy. 
 
+# Observation and Remarks
+The number of data per category can be found here(https://www.kaggle.com/code/rashedsumon/resume-dataset). As shown in the plot, the size of each class is not uniform. Although the whole process from splitting the data to evaluation ensured the class balance, smaller classes like Automobile, Agriculture or BPO didn’t do well in the test prediction.
 
 
 ## In case of Errors
